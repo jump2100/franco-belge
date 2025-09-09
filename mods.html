@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mods - FrancoBelge</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --main-color: #ffc311;
+      --font-family: 'Titillium Web', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #111;
+      font-family: Arial, sans-serif;
+      color: #fff;
+    }
+
+    /* ====== NAVBAR ====== */
+    nav {
+      position: relative;
+      width: 100%;
+      background: #000; /* fond noir discret */
+      padding: 10px 40px;
+    }
+
+    .flex {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav1 {
+      justify-content: flex-end;
+      gap: 30px;
+      padding-bottom: 10px;
+    }
+
+    .icons {
+      display: flex;
+      gap: 18px;
+    }
+    .icons i {
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+    .icons i:hover {
+      color: var(--main-color);
+    }
+
+    .lsbtn {
+      display: flex;
+    }
+    .lsbtn button {
+      border: none;
+      color: #fff;
+      background-color: var(--main-color);
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: 0.3s linear;
+      cursor: pointer;
+    }
+    .lsbtn button:nth-child(1) {
+      border-top-left-radius: 50px;
+      border-bottom-left-radius: 50px;
+      border-right: 1px solid #999;
+    }
+    .lsbtn button:nth-child(2) {
+      border-top-right-radius: 50px;
+      border-bottom-right-radius: 50px;
+    }
+    .lsbtn button:hover {
+      background-color: #fff;
+      color: black;
+    }
+
+    .mainnav {
+      justify-content: space-between;
+    }
+
+    .logo h1 a {
+      font-family: var(--font-family);
+      font-size: 40px;
+      font-weight: 800;
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s linear;
+    }
+    .logo h1 a span {
+      color: var(--main-color);
+    }
+    .logo h1 a:hover {
+      color: var(--main-color);
+    }
+    .logo h1 a:hover span {
+      color: #fff;
+    }
+
+    .navlist ul {
+      display: flex;
+      gap: 40px;
+      list-style: none;
+    }
+    .navlist ul li a {
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s linear;
+    }
+    .navlist ul li .active {
+      color: var(--main-color);
+    }
+    .navlist ul li a:hover {
+      color: var(--main-color);
+    }
+    .navlist ul li a i {
+      margin-left: 5px;
+      font-size: 10px;
+    }
+
+    /* ====== MODS CARDS ====== */
+    .mods-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .mod-card {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      background: #222;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .mod-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.7);
+    }
+
+    .mod-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: #63A621;
+      color: #fff;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .mod-content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 15px;
+      background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0));
+    }
+
+    .mod-title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .mod-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    .downloads {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .downloads i {
+      font-size: 14px;
+    }
+
+    .stars {
+      color: #FFD700;
+      font-size: 14px;
+    }
+
+    .date {
+      font-size: 13px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="container">
+    <div class="nav1 flex">
+      <div class="icons flex">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-google-plus-g"></i>
+        <i class="fa-brands fa-youtube"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitch"></i>
+      </div>
+      <div class="lsbtn flex">
+        <button>CONNEXION</button>
+        <button>S'INSCRIRE</button>
+      </div>
+    </div>
+
+    <div class="mainnav flex">
+      <div class="logo">
+        <h1><a href="/">FRANCO<span>BELGE</span></a></h1>
+      </div>
+      <div class="navlist">
+        <ul class="flex">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="/">Convoi</a></li>
+          <li><a href="jeux.html">Jeux<i class="fa-solid fa-angle-down"></i></a></li>
+          <li><a href="mods.html" class="active">Mods</a></li>
+          <li><a href="/">Boutique</a></li>
+          <li><a href="/">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MODS GRID -->
+  <div class="mods-container">
+    <!-- Carte 1 -->
+    <div class="mod-card">
+      <a href="serre.html">
+    <img src="img/fruit-orchards-fs25-Wh6R3.jpg" alt="Vergers Fruits">
+  </a>
+      <div class="badge">25</div>
+      <div class="mod-content">
+        <div class="mod-title">Vergers Fruits</div>
+        <div class="mod-info">
+          <div class="downloads">
+            <i class="fa fa-download"></i> 19 394
+            <span class="stars">★★★★☆</span>
+          </div>
+          <div class="date">10 mars 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carte 2 -->
+    <div class="mod-card">
+      <img src="img/vegetable-greenhouse-fs25-ba4vV.jpg" alt="Serre à légumes">
+      <div class="badge">25</div>
+      <div class="mod-content">
+        <div class="mod-title">Serre à légumes</div>
+        <div class="mod-info">
+          <div class="downloads">
+            <i class="fa fa-download"></i> 9 021
+            <span class="stars">★★★★☆</span>
+          </div>
+          <div class="date">9 janvier 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carte 3 -->
+    <div class="mod-card">
+      <img src="img/family-supermarket-fs25-v0NOY.jpg" alt="Family Supermarket">
+      <div class="badge">25</div>
+      <div class="mod-content">
+        <div class="mod-title">Family Supermarket</div>
+        <div class="mod-info">
+          <div class="downloads">
+            <i class="fa fa-download"></i> 4 758
+            <span class="stars">★★★★☆</span>
+          </div>
+          <div class="date">9 février 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carte 4 -->
+    <div class="mod-card">
+      <img src="img/fabric-production-fs25-BptDE.jpg" alt="Production de tissu">
+      <div class="badge">25</div>
+      <div class="mod-content">
+        <div class="mod-title">Production de tissu</div>
+        <div class="mod-info">
+          <div class="downloads">
+            <i class="fa fa-download"></i> 2 739
+            <span class="stars">★★★★☆</span>
+          </div>
+          <div class="date">24 janvier 2025</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

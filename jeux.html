@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Jeux - FrancoBelge</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --main-color: #ffc311;
+      --font-family: 'Titillium Web', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #111;
+      font-family: Arial, sans-serif;
+      color: #fff;
+    }
+
+    /* ====== NAVBAR ====== */
+    nav {
+      position: relative;
+      width: 100%;
+      background: #000;
+      padding: 10px 40px;
+    }
+
+    .flex {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav1 {
+      justify-content: flex-end;
+      gap: 30px;
+      padding-bottom: 10px;
+    }
+
+    .icons {
+      display: flex;
+      gap: 18px;
+    }
+    .icons i {
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+    .icons i:hover {
+      color: var(--main-color);
+    }
+
+    .lsbtn {
+      display: flex;
+    }
+    .lsbtn button {
+      border: none;
+      color: #fff;
+      background-color: var(--main-color);
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: 0.3s linear;
+      cursor: pointer;
+    }
+    .lsbtn button:nth-child(1) {
+      border-top-left-radius: 50px;
+      border-bottom-left-radius: 50px;
+      border-right: 1px solid #999;
+    }
+    .lsbtn button:nth-child(2) {
+      border-top-right-radius: 50px;
+      border-bottom-right-radius: 50px;
+    }
+    .lsbtn button:hover {
+      background-color: #fff;
+      color: black;
+    }
+
+    .mainnav {
+      justify-content: space-between;
+    }
+
+    .logo h1 a {
+      font-family: var(--font-family);
+      font-size: 40px;
+      font-weight: 800;
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s linear;
+    }
+    .logo h1 a span {
+      color: var(--main-color);
+    }
+    .logo h1 a:hover {
+      color: var(--main-color);
+    }
+    .logo h1 a:hover span {
+      color: #fff;
+    }
+
+    .navlist ul {
+      display: flex;
+      gap: 40px;
+      list-style: none;
+    }
+    .navlist ul li a {
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s linear;
+    }
+    .navlist ul li .active {
+      color: var(--main-color);
+    }
+    .navlist ul li a:hover {
+      color: var(--main-color);
+    }
+    .navlist ul li a i {
+      margin-left: 5px;
+      font-size: 10px;
+    }
+
+    /* ====== GRILLE DE JEUX ====== */
+    .games-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .game-card {
+      border-radius: 10px;
+      overflow: hidden;
+      background: #222;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .game-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.7);
+    }
+
+    .game-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="container">
+    <div class="nav1 flex">
+      <div class="icons flex">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-google-plus-g"></i>
+        <i class="fa-brands fa-youtube"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitch"></i>
+      </div>
+      <div class="lsbtn flex">
+        <button>CONNEXION</button>
+        <button>S'INSCRIRE</button>
+      </div>
+    </div>
+
+    <div class="mainnav flex">
+      <div class="logo">
+        <h1><a href="/">FRANCO<span>BELGE</span></a></h1>
+      </div>
+      <div class="navlist">
+        <ul class="flex">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="/">Convoi</a></li>
+          <li><a href="jeux.html">Jeux<i class="fa-solid fa-angle-down"></i></a></li>
+          <li><a href="mods.html">Mods</a></li>
+          <li><a href="/">Boutique</a></li>
+          <li><a href="/">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- GRILLE DE JEUX -->
+  <div class="games-container">
+    <div class="game-card"><a href="https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/"><img src="img/euro truck simulator 2.jpg" alt="Euro Truck Simulator 2"></a></div>
+    <div class="game-card"><img src="img/farming-simulator-25-keyart_1.jpg" alt="Stranded Alien Dawn"></div>
+        <div class="game-card"><img src="img/Game-Page-Box-Art_Grand-Theft-Auto-VI-Initis-1280x1920.jpg" alt="Lost Soul Aside"></div>
+    <div class="game-card"><img src="img/rocket-league-jaquette.jpg" alt="Cobra The Awakening"></div>
+    <div class="game-card"><img src="img/Transport_Fever_3_co9u3u.jpg" alt="Metal Gear Solid 3"></div>
+    <div class="game-card"><img src="img/RE9_Cover_EN.png" alt="Foundation"></div>
+    <div class="game-card"><img src="img/parisian_brasserie_simulator.jpg" alt="Lords of the Fallen"></div>
+    
+  </div>
+
+</body>
+</html>
